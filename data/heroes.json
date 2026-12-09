@@ -1,0 +1,60 @@
+{
+  "_comment": "Герої. Баланс у дусі LoL: база + приріст за рівень. range/ms — у метрах (≈ одиниці LoL / 100). Вміння Q W E R (R — ультімейт, ранги на 6/11/16).",
+  "knight": {
+    "name": "Вартовий", "title": "Лицар Мосту", "role": "Боєць · ближній бій", "order": 1,
+    "lore": "Останній вартовий Мосту Безодні. Щит, меч і впертість, якої вистачить на цілу армію скелетів.",
+    "ratings": { "attack": 7, "defense": 8, "magic": 1, "mobility": 5, "difficulty": 3 },
+    "model": "chars/KnightCharacter", "rig": "knight", "height": 1.8, "radius": 0.5, "weaponType": "blade", "starter": "short_sword",
+    "base": { "hp": 650, "mana": 300, "ad": 64, "ap": 0, "armor": 36, "mr": 32, "as": 0.625, "range": 2.2, "ms": 4.6, "hpRegen": 1.6, "manaRegen": 1.4 },
+    "growth": { "hp": 105, "mana": 40, "ad": 3.6, "armor": 4.4, "mr": 1.6, "asPct": 0.028, "hpRegen": 0.18, "manaRegen": 0.08 },
+    "passive": { "id": "grit", "name": "Гарт", "desc": "Кожна 3-тя автоатака дає щит на 8% макс. здоров'я на 3 с.", "every": 3, "shieldPct": 0.08, "dur": 3 },
+    "abilities": [
+      { "id": "cleave", "key": "Q", "name": "Розсічення", "type": "cone", "range": 4, "angle": 100,
+        "cost": 30, "cd": [6, 5.5, 5, 4.5, 4], "dmg": [60, 90, 120, 150, 180], "adRatio": 0.6, "bonusAdRatio": 0.8, "dmgType": "phys",
+        "effects": [{ "id": "bleed", "dur": 4, "tick": 0.5, "dmgPctAd": 0.04, "maxStacks": 5 }],
+        "desc": "Широкий удар конусом 4 м: фізичний урон і кровотеча (до 5 стаків)." },
+      { "id": "warcry", "key": "W", "name": "Бойовий клич", "type": "self", "radius": 5,
+        "cost": 50, "cd": [14, 13, 12, 11, 10], "armor": [20, 30, 40, 50, 60], "dur": 4,
+        "effects": [{ "id": "slow", "dur": 2, "pct": 0.3 }],
+        "desc": "+броня на 4 с, вороги в радіусі 5 м сповільнені на 30% на 2 с." },
+      { "id": "charge", "key": "E", "name": "Ривок", "type": "dash", "range": 6.5,
+        "cost": 40, "cd": [12, 11, 10, 9, 8], "dmg": [50, 80, 110, 140, 170], "adRatio": 0.3, "bonusAdRatio": 0.5, "dmgType": "phys",
+        "effects": [{ "id": "stun", "dur": 0.75 }],
+        "desc": "Ривок до 6.5 м: до ворога під курсором (урон, оглушення 0.75 с і атака) — або в бік, куди біжиш." },
+      { "id": "groundslam", "key": "R", "name": "Удар землі", "type": "circle", "radius": 5, "ult": true,
+        "cost": 100, "cd": [80, 70, 60], "dmg": [150, 250, 350], "adRatio": 0.5, "bonusAdRatio": 0.6, "dmgType": "phys",
+        "effects": [{ "id": "knockup", "dur": 1 }],
+        "desc": "Ультімейт. Стрибок і удар по колу 5 м: великий урон і підкидання на 1 с." }
+    ]
+  },
+  "alien": {
+    "name": "Ксеро", "title": "Зоряний Мандрівник", "role": "Маг · дальній бій", "order": 2,
+    "lore": "Прибулець, що впав з неба разом з уламком зірки. Посох зберігає її енергію — і її гнів.",
+    "ratings": { "attack": 4, "defense": 3, "magic": 9, "mobility": 6, "difficulty": 6 },
+    "model": "chars/Alien", "helmetModel": "chars/Alien_Helmet", "rig": "alien", "height": 1.75, "radius": 0.45, "weaponType": "staff", "starter": "apprentice_staff",
+    "projectile": { "color": "#7dffea", "speed": 18, "size": 1.1 },
+    "base": { "hp": 560, "mana": 420, "ad": 52, "ap": 10, "armor": 20, "mr": 30, "as": 0.625, "range": 5.5, "ms": 4.4, "hpRegen": 1.1, "manaRegen": 1.8 },
+    "growth": { "hp": 95, "mana": 30, "ad": 3, "ap": 4, "armor": 4.2, "mr": 1.3, "asPct": 0.022, "hpRegen": 0.12, "manaRegen": 0.1 },
+    "passive": { "id": "resonance", "name": "Зоряний резонанс", "desc": "Кожна 3-тя автоатака вибухає: 20 + 8×рівень + 30% СЗ магічного урону по цілі й ворогах поруч (2 м) і повертає 3% мани.", "every": 3, "base": 20, "perLvl": 8, "apRatio": 0.3, "radius": 2, "manaPct": 0.03 },
+    "abilities": [
+      { "id": "plasma", "key": "Q", "name": "Плазмова куля", "type": "skillshot", "range": 11, "width": 0.9, "speed": 24,
+        "cost": 50, "cd": [7, 6.5, 6, 5.5, 5], "dmg": [80, 120, 160, 200, 240], "apRatio": 0.7, "dmgType": "magic", "splash": 2.5,
+        "desc": "Куля летить у бік курсора й вибухає на першому ворогові: магічний урон, 50% урону ворогам поруч (2.5 м)." },
+      { "id": "gravity", "key": "W", "name": "Гравітаційна аномалія", "type": "ground", "range": 9, "radius": 3, "delay": 0.6,
+        "cost": 70, "cd": [12, 11, 10, 9, 8], "dmg": [70, 110, 150, 190, 230], "apRatio": 0.6, "dmgType": "magic",
+        "effects": [{ "id": "slow", "dur": 2, "pct": 0.45 }],
+        "desc": "Аномалія в точці (до 9 м): після 0.6 с магічний урон по колу 3 м і сповільнення на 45% на 2 с." },
+      { "id": "phase", "key": "E", "name": "Фазовий стрибок", "type": "blink", "range": 6,
+        "cost": 60, "cd": [15, 13.5, 12, 10.5, 9], "dmg": [40, 65, 90, 115, 140], "apRatio": 0.4, "dmgType": "magic", "radius": 2.5,
+        "desc": "Телепорт до 6 м: до ворога під курсором (на дистанцію атаки) — або в бік, куди біжиш. На місці прибуття імпульс б'є ворогів у радіусі 2.5 м." },
+      { "id": "starfall", "key": "R", "name": "Зорепад", "type": "ground", "range": 12, "radius": 5, "delay": 1.0, "ult": true,
+        "cost": 100, "cd": [100, 85, 70], "dmg": [200, 325, 450], "apRatio": 0.9, "dmgType": "magic",
+        "effects": [{ "id": "stun", "dur": 1 }, { "id": "burn", "dur": 3, "dmg": 18 }],
+        "desc": "Ультімейт. Уламок зірки падає в точку (до 12 м): через 1 с величезний магічний урон по колу 5 м, оглушення 1 с і підпал." }
+    ]
+  },
+  "summoners": [
+    { "id": "flash", "key": "D", "name": "Спалах", "cd": 90, "range": 4.5, "desc": "Миттєвий телепорт на 4.5 м у бік курсора." },
+    { "id": "heal", "key": "F", "name": "Зцілення", "cd": 120, "base": 90, "perLvl": 15, "desc": "Відновлює 90 + 15×рівень здоров'я і дає +30% швидкості руху на 1 с." }
+  ]
+}

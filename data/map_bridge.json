@@ -1,0 +1,46 @@
+{
+  "_comment": "Карта «Міст». Вісь захід (наша база, синя) → схід (ворог, червона). Одиниця — метр. Червона сторона дзеркальна до синьої по x.",
+  "bounds": { "x": 104, "z": 46 },
+  "lane": { "halfWidth": 11, "from": -96, "to": 96 },
+  "river": { "halfWidth": 11 },
+  "spawn": { "x": -81, "z": 0 },
+  "portal": { "x": -84, "z": 13 },
+
+  "structures": [
+    { "id": "tower1", "type": "tower", "name": "Вежа лінії", "x": -30, "z": 0, "hp": 3000, "armor": 40, "ad": 140, "range": 9, "requires": null },
+    { "id": "tower2", "type": "tower", "name": "Вежа лінії", "x": -50, "z": 0, "hp": 3300, "armor": 45, "ad": 160, "range": 9, "requires": "tower1" },
+    { "id": "seal",   "type": "seal",  "name": "Печатка",    "x": -66, "z": 0, "hp": 3600, "armor": 30, "requires": "tower2" },
+    { "id": "coreTowerN", "type": "tower", "name": "Вежа ядра", "x": -76, "z": -6, "hp": 2800, "armor": 45, "ad": 170, "range": 8.5, "requires": "seal" },
+    { "id": "coreTowerS", "type": "tower", "name": "Вежа ядра", "x": -76, "z": 6, "hp": 2800, "armor": 45, "ad": 170, "range": 8.5, "requires": "seal" },
+    { "id": "core",   "type": "core",  "name": "Ядро",       "x": -88, "z": 0, "hp": 5500, "armor": 30, "requires": ["coreTowerN", "coreTowerS"] }
+  ],
+  "enemyCoreName": "Обеліск",
+
+  "waves": {
+    "interval": 30, "first": 8, "scalePerWave": 0.06,
+    "enemy": [{ "mob": "skelMinion", "n": 3 }, { "mob": "skelMage", "n": 3 }],
+    "enemyExtra": [
+      { "every": 3, "mob": "skelWarrior", "n": 1 },
+      { "every": 2, "from": 4, "mob": "skelRogue", "n": 1 },
+      { "every": 5, "mob": "abyssKnight", "n": 1, "announce": "з'явився Лицар Безодні!" }
+    ],
+    "ally": [{ "mob": "allyKnight", "n": 3 }, { "mob": "allyRanger", "n": 3 }],
+    "allyExtra": [{ "every": 3, "mob": "allyBarbarian", "n": 1 }]
+  },
+  "survival": { "interval": 24, "first": 10, "scalePerWave": 0.11, "bossEvery": 10 },
+  "fountain": { "x": -81, "z": 0, "r": 5.5 },
+
+  "camps": [
+    { "id": "ratsNW",   "x": -45, "z": -30, "mobs": [["rat", -1.5, 0], ["rat", 1.5, 0.5], ["rat", 0, 1.8]], "respawn": 60 },
+    { "id": "frogsSW",  "x": -45, "z": 31,  "mobs": [["frog", -1.5, 0], ["frog", 1.8, 0.4]], "respawn": 60 },
+    { "id": "snakesNW2","x": -70, "z": -32, "mobs": [["snakeAngry", 0, 0], ["snake", -2.5, 1.2], ["snake", 2.5, 1.2]], "respawn": 90 },
+    { "id": "waspsSW2", "x": -24, "z": 33,  "mobs": [["wasp", -1.5, 0], ["wasp", 1.5, 0], ["wasp", 0, 1.6]], "respawn": 60 },
+    { "id": "spidersNE","x": 45,  "z": -30, "mobs": [["spiderQueen", 0, 0], ["spider", -2.8, 1.5], ["spider", 2.8, 1.5]], "respawn": 90 },
+    { "id": "slimesSE", "x": 45,  "z": 31,  "mobs": [["slime", 0, 0], ["bat", -2.2, 1.2], ["bat", 2.2, 1.2]], "respawn": 75 },
+    { "id": "snakesNE2","x": 24,  "z": -33, "mobs": [["snake", -1.6, 0], ["snake", 1.6, 0]], "respawn": 60 },
+    { "id": "frogsSE2", "x": 70,  "z": 32,  "mobs": [["frog", -1.8, 0], ["frog", 1.8, 0], ["frog", 0, 1.8]], "respawn": 75 }
+  ],
+
+  "relics": [ { "x": -20, "z": -9.5 }, { "x": -20, "z": 9.5 }, { "x": 20, "z": -9.5 }, { "x": 20, "z": 9.5 } ],
+  "relicRespawn": 60
+}

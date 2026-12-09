@@ -1,0 +1,23 @@
+{
+  "_comment": "Таблиці луту. gold — [мін, макс]. drops — матеріали: chance 0..1, n — [мін, макс]. item — шанс предмета. minRarity — гарантована мінімальна рідкість.",
+  "skelMinion":  { "gold": [8, 14],  "drops": [{ "id": "iron_ore", "chance": 0.45, "n": [1, 2] }, { "id": "leather", "chance": 0.2, "n": [1, 1] }, { "id": "knight_bone", "chance": 0.06, "n": [1, 1] }], "item": 0.04 },
+  "skelMage":    { "gold": [7, 12],  "drops": [{ "id": "wood", "chance": 0.35, "n": [1, 2] }, { "id": "mana_crystal", "chance": 0.08, "n": [1, 1] }, { "id": "knight_bone", "chance": 0.05, "n": [1, 1] }], "item": 0.04 },
+  "skelWarrior": { "gold": [18, 28], "drops": [{ "id": "iron_ore", "chance": 0.8, "n": [2, 4] }, { "id": "knight_bone", "chance": 0.3, "n": [1, 2] }], "item": 0.15 },
+  "skelRogue":   { "gold": [12, 18], "drops": [{ "id": "leather", "chance": 0.5, "n": [1, 2] }, { "id": "venom_gland", "chance": 0.15, "n": [1, 1] }, { "id": "knight_bone", "chance": 0.12, "n": [1, 1] }], "item": 0.08 },
+  "bat":         { "gold": [7, 12],  "drops": [{ "id": "wood", "chance": 0.4, "n": [1, 2] }, { "id": "mana_crystal", "chance": 0.05, "n": [1, 1] }], "item": 0.03 },
+  "slime":       { "gold": [18, 28], "drops": [{ "id": "iron_ore", "chance": 0.8, "n": [2, 4] }, { "id": "venom_gland", "chance": 0.15, "n": [1, 1] }], "item": 0.15 },
+  "abyssKnight": { "gold": [60, 90], "drops": [{ "id": "mana_crystal", "chance": 0.9, "n": [1, 3] }, { "id": "knight_bone", "chance": 0.9, "n": [1, 3] }, { "id": "abyss_essence", "chance": 0.15, "n": [1, 1] }], "item": 1.0 },
+  "dragon":      { "gold": [300, 400], "drops": [{ "id": "abyss_essence", "chance": 1, "n": [2, 4] }, { "id": "mana_crystal", "chance": 1, "n": [3, 5] }], "item": 1.0, "items": 2, "minRarity": "rare" },
+
+  "rat":         { "gold": [4, 8],   "drops": [{ "id": "leather", "chance": 0.6, "n": [1, 2] }], "item": 0.02 },
+  "frog":        { "gold": [6, 10],  "drops": [{ "id": "venom_gland", "chance": 0.4, "n": [1, 1] }, { "id": "leather", "chance": 0.3, "n": [1, 1] }], "item": 0.03 },
+  "spider":      { "gold": [6, 10],  "drops": [{ "id": "spider_silk", "chance": 0.5, "n": [1, 2] }], "item": 0.03 },
+  "spiderQueen": { "gold": [35, 55], "drops": [{ "id": "spider_silk", "chance": 1, "n": [2, 4] }, { "id": "venom_gland", "chance": 0.6, "n": [1, 2] }, { "id": "mana_crystal", "chance": 0.4, "n": [1, 2] }], "item": 0.5 },
+  "snake":       { "gold": [6, 10],  "drops": [{ "id": "venom_gland", "chance": 0.45, "n": [1, 1] }, { "id": "leather", "chance": 0.35, "n": [1, 2] }], "item": 0.03 },
+  "snakeAngry":  { "gold": [30, 50], "drops": [{ "id": "venom_gland", "chance": 1, "n": [2, 3] }, { "id": "leather", "chance": 0.8, "n": [2, 3] }, { "id": "knight_bone", "chance": 0.3, "n": [1, 1] }], "item": 0.5 },
+  "wasp":        { "gold": [4, 7],   "drops": [{ "id": "venom_gland", "chance": 0.25, "n": [1, 1] }, { "id": "wood", "chance": 0.2, "n": [1, 1] }], "item": 0.02 },
+
+  "tower":       { "gold": [80, 120], "drops": [{ "id": "mana_crystal", "chance": 0.7, "n": [1, 2] }, { "id": "knight_bone", "chance": 0.7, "n": [1, 2] }, { "id": "iron_ore", "chance": 1, "n": [3, 5] }], "item": 0.5 },
+  "seal":        { "gold": [150, 200], "drops": [{ "id": "abyss_essence", "chance": 0.6, "n": [1, 1] }, { "id": "mana_crystal", "chance": 1, "n": [2, 3] }], "item": 1.0, "minRarity": "uncommon" },
+  "victoryChest":{ "gold": [400, 600], "drops": [{ "id": "abyss_essence", "chance": 1, "n": [2, 3] }, { "id": "obelisk_heart", "chance": 0.35, "n": [1, 1] }], "item": 1.0, "items": 2, "minRarity": "rare" }
+}

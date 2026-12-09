@@ -1,0 +1,96 @@
+{
+  "rarities": [
+    { "id": "common",    "name": "Звичайний",   "color": "#b9b9b9", "affixes": 0, "sellMult": 1 },
+    { "id": "uncommon",  "name": "Незвичайний", "color": "#4fd35b", "affixes": 1, "sellMult": 2 },
+    { "id": "rare",      "name": "Рідкісний",   "color": "#4c9bff", "affixes": 2, "sellMult": 5 },
+    { "id": "epic",      "name": "Епічний",     "color": "#b45cff", "affixes": 3, "sellMult": 12, "effect": true },
+    { "id": "legendary", "name": "Легендарний", "color": "#ff9a2e", "affixes": 3, "sellMult": 30, "effect": true, "unique": true }
+  ],
+
+  "slots": [
+    { "id": "weapon", "name": "Зброя" }, { "id": "helmet", "name": "Шолом" }, { "id": "armor", "name": "Обладунок" },
+    { "id": "gloves", "name": "Рукавиці" }, { "id": "boots", "name": "Чоботи" }, { "id": "amulet", "name": "Амулет" }
+  ],
+
+  "stats": {
+    "hp": { "name": "Здоров'я", "fmt": "int" }, "mana": { "name": "Мана", "fmt": "int" }, "ad": { "name": "Сила атаки", "fmt": "int" }, "ap": { "name": "Сила здібностей", "fmt": "int" },
+    "armor": { "name": "Броня", "fmt": "int" }, "mr": { "name": "Опір магії", "fmt": "int" }, "asPct": { "name": "Шв. атаки", "fmt": "pct" },
+    "crit": { "name": "Шанс криту", "fmt": "pct" }, "ah": { "name": "Прискорення вмінь", "fmt": "int" }, "ms": { "name": "Шв. руху", "fmt": "ms" },
+    "lifesteal": { "name": "Вампіризм", "fmt": "pct" }, "hpRegen": { "name": "Відновлення HP/с", "fmt": "dec" }
+  },
+
+  "bases": [
+    { "id": "short_sword", "slot": "weapon", "wtype": "blade", "name": "Короткий меч", "model": "chars/ShortSword", "stats": { "ad": 9, "asPct": 0.05 }, "value": 30 },
+    { "id": "sword",       "slot": "weapon", "wtype": "blade", "name": "Меч",          "model": "chars/Sword",      "stats": { "ad": 14 }, "value": 40 },
+    { "id": "katana",      "slot": "weapon", "wtype": "blade", "name": "Катана",       "model": "chars/Katana",     "stats": { "ad": 11, "crit": 0.08 }, "value": 45 },
+    { "id": "club",        "slot": "weapon", "wtype": "blade", "name": "Булава",       "model": "chars/Club",       "stats": { "ad": 17, "asPct": -0.05 }, "value": 35 },
+    { "id": "apprentice_staff", "slot": "weapon", "wtype": "staff", "name": "Посох учня",   "model": "kk/adv/staff",   "stats": { "ap": 20, "mana": 60 }, "value": 30 },
+    { "id": "star_staff",  "slot": "weapon", "wtype": "staff", "name": "Зоряний посох",     "model": "kk/wpn/staff_A", "stats": { "ap": 34 }, "value": 45 },
+    { "id": "void_staff",  "slot": "weapon", "wtype": "staff", "name": "Посох порожнечі",   "model": "kk/wpn/staff_B", "stats": { "ap": 26, "ah": 8 }, "value": 45 },
+    { "id": "wand",        "slot": "weapon", "wtype": "staff", "name": "Жезл іскор",        "model": "kk/adv/wand",    "stats": { "ap": 18, "asPct": 0.12 }, "value": 35 },
+    { "id": "helm_guard",  "slot": "helmet", "name": "Шолом вартового", "model": "chars/Helmet1", "stats": { "hp": 80, "armor": 6 }, "value": 30 },
+    { "id": "helm_crest",  "slot": "helmet", "name": "Шолом із гребенем", "model": "chars/Helmet2", "stats": { "hp": 60, "armor": 5, "mr": 6 }, "value": 35 },
+    { "id": "helm_knight", "slot": "helmet", "name": "Великий шолом", "model": "chars/Helmet3", "stats": { "hp": 120, "armor": 9 }, "value": 45 },
+    { "id": "pauldrons",   "slot": "armor",  "name": "Наплічники",   "model": "chars/ShoulderPads", "stats": { "hp": 110, "armor": 12 }, "value": 40 },
+    { "id": "mail",        "slot": "armor",  "name": "Кольчуга",     "model": "chars/ShoulderPads", "stats": { "hp": 160, "armor": 9, "mr": 6 }, "value": 45 },
+    { "id": "gloves",      "slot": "gloves", "name": "Шкіряні рукавиці", "icon": "gloves", "stats": { "asPct": 0.07, "ad": 3 }, "value": 25 },
+    { "id": "gauntlets",   "slot": "gloves", "name": "Латні рукавиці",   "icon": "gauntlets", "stats": { "armor": 6, "ad": 5 }, "value": 30 },
+    { "id": "boots",       "slot": "boots",  "name": "Чоботи",       "icon": "boots", "stats": { "ms": 0.3, "armor": 3 }, "value": 25 },
+    { "id": "amulet",      "slot": "amulet", "name": "Амулет",       "icon": "amulet", "stats": { "hp": 60, "mr": 8 }, "value": 35 }
+  ],
+
+  "affixes": [
+    { "stat": "ad", "min": 4, "max": 10 }, { "stat": "ap", "min": 8, "max": 20 }, { "stat": "hp", "min": 40, "max": 120 }, { "stat": "armor", "min": 4, "max": 12 },
+    { "stat": "mr", "min": 4, "max": 12 }, { "stat": "asPct", "min": 0.04, "max": 0.12 }, { "stat": "crit", "min": 0.04, "max": 0.1 },
+    { "stat": "ah", "min": 5, "max": 15 }, { "stat": "ms", "min": 0.1, "max": 0.3 }, { "stat": "lifesteal", "min": 0.02, "max": 0.06 },
+    { "stat": "hpRegen", "min": 0.5, "max": 2 }, { "stat": "mana", "min": 30, "max": 90 }
+  ],
+
+  "effects": {
+    "thorns":    { "name": "Шипи", "desc": "Повертає {v}% отриманого фіз. урону атакувальнику.", "v": 15 },
+    "burnOnHit": { "name": "Палаючий удар", "desc": "Атаки підпалюють ціль: {v} маг. урону кожні 0.5 с протягом 3 с.", "v": 6 },
+    "frostOnHit":{ "name": "Холод", "desc": "Атаки сповільнюють ціль на {v}% на 1.5 с.", "v": 15 },
+    "vampire":   { "name": "Спрага", "desc": "Вампіризм +{v}%.", "v": 8 },
+    "chain":     { "name": "Ланцюгова блискавка", "desc": "Кожна 4-та атака б'є ще 3 цілі поруч на {v} маг. урону.", "v": 40 },
+    "rage":      { "name": "Лють", "desc": "+{v}% шв. атаки, коли HP < 30%.", "v": 40 },
+    "execute":   { "name": "Добивання", "desc": "+{v}% урону по цілях із HP < 35%.", "v": 20 }
+  },
+
+  "materials": [
+    { "id": "iron_ore",      "name": "Залізна руда",   "rarity": "common",   "price": 6,   "model": "res/Iron_Nugget_Medium" },
+    { "id": "leather",       "name": "Шкіра",          "rarity": "common",   "price": 5,   "model": "res/Textiles_A" },
+    { "id": "wood",          "name": "Деревина",       "rarity": "common",   "price": 4,   "model": "res/Wood_Log_A" },
+    { "id": "venom_gland",   "name": "Отруйна залоза", "rarity": "uncommon", "price": 12,  "model": "dungeon/bottle_A_green" },
+    { "id": "spider_silk",   "name": "Павучий шовк",   "rarity": "uncommon", "price": 14,  "model": "res/Textiles_C" },
+    { "id": "mana_crystal",  "name": "Кристал мани",   "rarity": "uncommon", "price": 20,  "model": "res/Silver_Nugget_Medium", "tint": "#5fd0ff" },
+    { "id": "knight_bone",   "name": "Кістка лицаря",  "rarity": "uncommon", "price": 16,  "model": "res/Stone_Chunks_Small", "tint": "#efe3c4" },
+    { "id": "abyss_essence", "name": "Есенція Безодні","rarity": "rare",     "price": 65,  "model": "res/Copper_Nugget_Medium", "tint": "#a45cff" },
+    { "id": "obelisk_heart", "name": "Серце Обеліска", "rarity": "epic",     "price": 220, "model": "res/Gold_Nugget_Large", "tint": "#ff4040" }
+  ],
+
+  "consumables": [
+    { "id": "hp_potion",   "key": "1", "name": "Зілля здоров'я", "price": 50, "heal": 0.45, "dur": 5, "model": "dungeon/bottle_A_labeled_brown", "tint": "#ff5a5a" },
+    { "id": "mana_potion", "key": "2", "name": "Зілля мани",     "price": 40, "mana": 0.5, "dur": 5, "model": "dungeon/bottle_B_green", "tint": "#5aa0ff" }
+  ],
+
+  "recipes": [
+    { "id": "r_boots",   "name": "Чоботи мандрівника", "base": "boots",       "mats": { "leather": 6 }, "gold": 150, "bonus": { "ms": 0.4 } },
+    { "id": "r_sword",   "name": "Сталевий меч",       "base": "sword",       "mats": { "iron_ore": 8, "wood": 2 }, "gold": 100 },
+    { "id": "r_helm",    "name": "Шолом вартового",    "base": "helm_guard",  "mats": { "iron_ore": 6, "leather": 2 }, "gold": 120 },
+    { "id": "r_gloves",  "name": "Павучі рукавиці",    "base": "gloves",      "mats": { "spider_silk": 4, "leather": 3 }, "gold": 200, "bonus": { "asPct": 0.08 } },
+    { "id": "r_mail",    "name": "Кольчуга шипів",     "base": "mail",        "mats": { "iron_ore": 10, "leather": 4, "knight_bone": 2 }, "gold": 400, "effect": "thorns" },
+    { "id": "r_frost",   "name": "Клинок криги",       "base": "katana",      "mats": { "wood": 6, "mana_crystal": 5 }, "gold": 450, "effect": "frostOnHit" },
+    { "id": "r_staff",   "name": "Посох архімага",     "base": "star_staff",  "mats": { "wood": 6, "mana_crystal": 4 }, "gold": 300, "bonus": { "ap": 15, "mana": 80 } },
+    { "id": "r_wand",    "name": "Жезл криги",         "base": "wand",        "mats": { "wood": 4, "mana_crystal": 5, "spider_silk": 2 }, "gold": 450, "effect": "frostOnHit" },
+    { "id": "r_flame",   "name": "Палаючий клинок",    "base": "sword",       "mats": { "iron_ore": 12, "mana_crystal": 3, "abyss_essence": 1 }, "gold": 600, "effect": "burnOnHit" },
+    { "id": "r_venom",   "name": "Отруйний амулет",    "base": "amulet",      "mats": { "venom_gland": 5, "knight_bone": 1 }, "gold": 350, "effect": "execute" },
+    { "id": "r_vampire", "name": "Амулет вампіра",     "base": "amulet",      "mats": { "knight_bone": 3, "abyss_essence": 2 }, "gold": 700, "effect": "vampire" },
+    { "id": "r_crown",   "name": "Корона Обеліска",    "base": "helm_knight", "mats": { "obelisk_heart": 1, "abyss_essence": 3, "iron_ore": 10 }, "gold": 1500, "effect": "rage", "minRarity": "epic" }
+  ],
+
+  "difficulty": [
+    { "id": 1, "name": "I",   "mult": 1.0, "ilvl": 1, "rarityWeights": [70, 25, 5, 0, 0] },
+    { "id": 2, "name": "II",  "mult": 1.6, "ilvl": 2, "rarityWeights": [55, 30, 12, 3, 0] },
+    { "id": 3, "name": "III", "mult": 2.4, "ilvl": 3, "rarityWeights": [40, 35, 18, 6, 1] }
+  ]
+}
